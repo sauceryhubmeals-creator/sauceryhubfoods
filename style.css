@@ -1,0 +1,33 @@
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid orange;
+}
+
+th {
+    background: orange;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background: #fffaf2;
+}
+
+.testimonials {
+    padding: 20px;
+}
+
+.test-box {
+    background: #fff5e6;
+    margin: 10px auto;
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid orange;
+}
